@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burgess Property Priority</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <div style="text-align: center">
+        <button class="button" id="button1" onclick="document.getElementById('main1').style.display='flex'; document.getElementById('main2').style.display='none'; document.getElementById('main3').style.display='none'; document.getElementById('main4').style.display='none'; document.getElementById('container1').style.display='grid'; document.getElementById('container2').style.display='none'; document.getElementById('container3').style.display='none'; document.getElementById('container4').style.display='none'">$300-600k</button>
+        <button class="button" id="button2" onclick="document.getElementById('main2').style.display='flex'; document.getElementById('main1').style.display='none'; document.getElementById('main3').style.display='none'; document.getElementById('main4').style.display='none'; document.getElementById('container2').style.display='grid'; document.getElementById('container1').style.display='none'; document.getElementById('container3').style.display='none'; document.getElementById('container4').style.display='none'">$600-900k</button>
+        <button class="button" id="button3" onclick="document.getElementById('main3').style.display='flex'; document.getElementById('main2').style.display='none'; document.getElementById('main1').style.display='none'; document.getElementById('main4').style.display='none'; document.getElementById('container3').style.display='grid'; document.getElementById('container2').style.display='none'; document.getElementById('container1').style.display='none'; document.getElementById('container4').style.display='none'">$900k-1.5m</button>
+        <button class="button" id="button4" onclick="document.getElementById('main4').style.display='flex'; document.getElementById('main2').style.display='none'; document.getElementById('main3').style.display='none'; document.getElementById('main1').style.display='none'; document.getElementById('container4').style.display='grid'; document.getElementById('container2').style.display='none'; document.getElementById('container3').style.display='none'; document.getElementById('container1').style.display='none'">$1.5m+</button>
+    </div><br>
+    <div class="main1" id="main1">
+            <div class="High1 column high">
+                <p class="label">High</p>
+            </div>
+            <div class="Medium1 column medium">
+                <p class="label">Medium</p>
+            </div>
+            <div class="Low1 column low">
+                <p class="label">Low</p>
+            </div>
+    </div>
+    <div class="main2" id="main2">
+            <div class="High2 column high">
+                <p class="label">High</p>
+            </div>
+            <div class="Medium2 column medium">
+                <p class="label">Medium</p>
+            </div>
+            <div class="Low2 column low">
+                <p class="label">Low</p>
+            </div>
+    </div>
+    <div class="main3" id="main3">
+            <div class="High3 column high">
+                <p class="label">High</p>
+            </div>
+            <div class="Medium3 column medium">
+                <p class="label">Medium</p>
+            </div>
+            <div class="Low3 column low">
+                <p class="label">Low</p>
+            </div>
+    </div>
+    <div class="main4" id="main4">
+            <div class="High4 column high">
+                <p class="label">High</p>
+            </div>
+            <div class="Medium4 column medium">
+                <p class="label">Medium</p>
+            </div>
+            <div class="Low4 column low">
+                <p class="label">Low</p>
+            </div>
+    </div>
+    <br>
+    <div class="container" id="container1">
+        <img src="Location.png" id="location1" width="400" height="100" class="tile" draggable="true">
+        <img src="Schools.png" id="schools1" width="400" height="100" class="tile" draggable="true">
+        <img src="View.png" id="view1" width="400" height="100" class="tile" draggable="true">
+        <img src="Gated.png" id="gated1" width="400" height="100" class="tile" draggable="true">
+        <img src="CDD.png" id="cdd1" width="400" height="100" class="tile" draggable="true">
+        <img src="Pool.png" id="pool1" width="400" height="100" class="tile" draggable="true">
+        <img src="Kitchen.png" id="kitchen1" width="400" height="100" class="tile" draggable="true">
+        <img src="Garage.png" id="garage1" width="400" height="100" class="tile" draggable="true">
+        <img src="Bonus.png" id="bonus1" width="400" height="100" class="tile" draggable="true">
+        <img src="Hurricane.png" id="hurricane1" width="400" height="100" class="tile" draggable="true">
+        <img src="Gas.png" id="gas1" width="400" height="100" class="tile" draggable="true">
+    </div>
+    <div class="container" id="container2">
+        <img src="Location.png" id="location2" width="400" height="100" class="tile" draggable="true">
+        <img src="Schools.png" id="schools2" width="400" height="100" class="tile" draggable="true">
+        <img src="View.png" id="view2" width="400" height="100" class="tile" draggable="true">
+        <img src="Gated.png" id="gated2" width="400" height="100" class="tile" draggable="true">
+        <img src="CDD.png" id="cdd2" width="400" height="100" class="tile" draggable="true">
+        <img src="Pool.png" id="pool2" width="400" height="100" class="tile" draggable="true">
+        <img src="Kitchen.png" id="kitchen2" width="400" height="100" class="tile" draggable="true">
+        <img src="Garage.png" id="garage2" width="400" height="100" class="tile" draggable="true">
+        <img src="Bonus.png" id="bonus2" width="400" height="100" class="tile" draggable="true">
+        <img src="Hurricane.png" id="hurricane2" width="400" height="100" class="tile" draggable="true">
+        <img src="Gas.png" id="gas2" width="400" height="100" class="tile" draggable="true">
+    </div>
+    <div class="container" id="container3">
+        <img src="Location.png" id="location3" width="400" height="100" class="tile" draggable="true">
+        <img src="Schools.png" id="schools3" width="400" height="100" class="tile" draggable="true">
+        <img src="View.png" id="view3" width="400" height="100" class="tile" draggable="true">
+        <img src="Gated.png" id="gated3" width="400" height="100" class="tile" draggable="true">
+        <img src="CDD.png" id="cdd3" width="400" height="100" class="tile" draggable="true">
+        <img src="Pool.png" id="pool3" width="400" height="100" class="tile" draggable="true">
+        <img src="Kitchen.png" id="kitchen3" width="400" height="100" class="tile" draggable="true">
+        <img src="Garage.png" id="garage3" width="400" height="100" class="tile" draggable="true">
+        <img src="Bonus.png" id="bonus3" width="400" height="100" class="tile" draggable="true">
+        <img src="Hurricane.png" id="hurricane3" width="400" height="100" class="tile" draggable="true">
+        <img src="Gas.png" id="gas3" width="400" height="100" class="tile" draggable>
+    </div>
+    <div class="container" id="container4">
+        <img src="Location.png" id="location4" width="400" height="100" class="tile" draggable="true">
+        <img src="Schools.png" id="schools4" width="400" height="100" class="tile" draggable="true">
+        <img src="View.png" id="view4" width="400" height="100" class="tile" draggable="true">
+        <img src="Gated.png" id="gated4" width="400" height="100" class="tile" draggable="true">
+        <img src="CDD.png" id="cdd4" width="400" height="100" class="tile" draggable="true">
+        <img src="Pool.png" id="pool4" width="400" height="100" class="tile" draggable="true">
+        <img src="Kitchen.png" id="kitchen4" width="400" height="100" class="tile" draggable="true">
+        <img src="Garage.png" id="garage4" width="400" height="100" class="tile" draggable="true">
+        <img src="Bonus.png" id="bonus4" width="400" height="100" class="tile" draggable="true">
+        <img src="Hurricane.png" id="hurricane4" width="400" height="100" class="tile" draggable="true">
+        <img src="Gas.png" id="gas4" width="400" height="100" class="tile" draggable="true">
+    </div>
+    <script src="drag.js"></script>
+</body>
+</html>
